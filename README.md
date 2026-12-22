@@ -42,9 +42,16 @@ For each rendered entry, `embed-data.lua`:
 
 The filter writes no English text into the page, so a translated lesson can use it unchanged.
 
-## Not yet tested
+## Importing into Zotero
 
-Importing the built page into Zotero with the browser connector, and which of the two embedded formats the connector prefers when both are present.
+Tested on December 22, 2026 with Zotero's [translation server](https://github.com/zotero/translation-server) (commit dc641b4, translators at 474691f), which runs the same translators as the browser connector.
+
+- **The COinS spans are what Zotero reads.** On the live page, the COinS translator offered all 13 entries. Titles, languages (including the two corrections), journals, volumes, issues, pages, ISSNs, and authors came through as they are in `data/bibliography.json`, with Japanese names split into family and given names.
+- **Entries with no authors get looked up.** When a COinS span has a title but no creators, Zotero fetches the record by its DOI and fills the gaps. The two chapters came back with the book's editors as authors of the book, and the Zotero blog post came back with an author named “Collectif.”
+- **Blog posts arrive as web pages.** COinS has no blog-post format, so Zotero saved them as web pages without the blog's name, except the post it looked up.
+- **The JSON-LD is not read.** None of Zotero's general translators reads a schema.org JSON-LD block; only some site-specific translators do. With the COinS spans removed, Zotero fell back to finding the DOIs in the page text and fetching each record from Crossref, which drops the corrections. The JSON-LD is for search engines and other tools, not Zotero.
+
+Not tested: the browser connector itself, other reference managers, and Zotero's handling of a page with only one entry.
 
 ## Credits
 
