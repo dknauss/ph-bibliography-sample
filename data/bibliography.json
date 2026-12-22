@@ -1,0 +1,582 @@
+[
+  {
+    "publisher": "Routledge",
+    "DOI": "10.4324/9780203051238-6",
+    "type": "chapter",
+    "page": "45-64",
+    "title": "Metadata and Bibliographic Control: Soul-Mates or Two Solitudes?",
+    "container-title": "Metadata",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          11,
+          12
+        ]
+      ]
+    },
+    "ISBN": "9780203051238",
+    "URL": "http://dx.doi.org/10.4324/9780203051238-6",
+    "id": "9780203051238-6"
+  },
+  {
+    "publisher": "Routledge",
+    "DOI": "10.4324/9781315829661-29",
+    "type": "chapter",
+    "page": "419-432",
+    "title": "FRBR and Linked Data: Connecting FRBR and Linked Data",
+    "container-title": "The FRBR Family of Conceptual Models",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          10,
+          29
+        ]
+      ]
+    },
+    "ISBN": "9781315829661",
+    "URL": "http://dx.doi.org/10.4324/9781315829661-29",
+    "id": "9781315829661-29"
+  },
+  {
+    "publisher": "Yale University Press",
+    "DOI": "10.12987/9780300168495",
+    "type": "book",
+    "title": "Too Much to Know",
+    "author": [
+      {
+        "given": "Ann M.",
+        "family": "Blair",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          14
+        ]
+      ]
+    },
+    "ISBN": "9780300168495",
+    "URL": "http://dx.doi.org/10.12987/9780300168495",
+    "id": "blair2017"
+  },
+  {
+    "publisher": "Wiley",
+    "issue": "4",
+    "DOI": "10.2307/2505502",
+    "type": "article-journal",
+    "page": "53",
+    "title": "The Footnote from De Thou to Ranke",
+    "volume": "33",
+    "author": [
+      {
+        "given": "Anthony",
+        "family": "Grafton",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "History and Theory",
+    "issued": {
+      "date-parts": [
+        [
+          1994,
+          12
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.2307/2505502",
+    "ISSN": "0018-2656",
+    "id": "grafton1994"
+  },
+  {
+    "publisher": "Japan Medical Library Association",
+    "issue": "3-4",
+    "DOI": "10.7142/igakutoshokan.21.193",
+    "type": "article-journal",
+    "page": "193-201",
+    "title": "Bibliographies of Medical Books",
+    "volume": "21",
+    "author": [
+      {
+        "given": "Hayao",
+        "family": "IWAMOTO",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": "Igaku Toshokan",
+    "language": "ja",
+    "issued": {
+      "date-parts": [
+        [
+          1974
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.7142/igakutoshokan.21.193",
+    "ISSN": "0445-2429",
+    "id": "iwamoto1974"
+  },
+  {
+    "DOI": "10.1241/johokanri.53.704",
+    "URL": "https://doi.org/10.1241/johokanri.53.704",
+    "language": "ja",
+    "title": "計量書誌学研究の動向　計量書誌学的指標",
+    "author": [
+      {
+        "given": "冬樹",
+        "family": "芳鐘"
+      }
+    ],
+    "publisher": "国立研究開発法人 科学技術振興機構",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "53",
+    "page": "704-708",
+    "ISSN": "00217298",
+    "container-title": "情報管理",
+    "type": "article-journal",
+    "id": "johokanri53704"
+  },
+  {
+    "publisher": "Front Matter",
+    "abstract": "<jats:p>Over the past few months, Citation Style Language developers have worked to address a backlog of feature requests. This work will be reflected in two upcoming releases. The first of these, 1.0.2, is slated for release shortly. Its focus is on easy to implement, non-controversial additions, principally new item types, fields, and terms. We're seeking public comment on the planned released from now until July 26, 2020, 12pm EDT.</jats:p>",
+    "DOI": "10.59350/zwdq7-waa43",
+    "type": "post-weblog",
+    "title": "Seeking Public Comment on CSL 1.0.2 Release",
+    "author": [
+      {
+        "given": "Sebastian",
+        "family": "Karcher",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          7,
+          11
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.59350/zwdq7-waa43",
+    "id": "karcher2020"
+  },
+  {
+    "publisher": "Front Matter",
+    "abstract": "<jats:p>&lt;strong&gt; Edit 10.04.09: &lt;/strong&gt; &lt;em&gt; der Beitrag hat erfreulicherweise schon nach kurzer Zeit eine Diskussion entstehen lassen. &lt;/em&gt;</jats:p>",
+    "DOI": "10.59350/c3wkh-25d98",
+    "type": "post-weblog",
+    "title": "Digitale Geisteswissenschaften in Deutschland?",
+    "author": [
+      {
+        "given": "Cornelius",
+        "family": "Puschmann",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          4,
+          8
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.59350/c3wkh-25d98",
+    "language": "de",
+    "id": "puschmann2009"
+  },
+  {
+    "publisher": "University of Sussex",
+    "issue": "3",
+    "abstract": "<jats:p>In this tutorial, you will first learn the basics of Markdown—an easy to read and write markup syntax for plain text—as well as Pandoc, a command line tool that converts plain text into a number of beautifully formatted file types: PDF, .docx, HTML, LaTeX, slide decks, and more.</jats:p>",
+    "DOI": "10.46430/phen0041",
+    "type": "article-journal",
+    "title": "Sustainable Authorship in Plain Text using Pandoc and Markdown",
+    "author": [
+      {
+        "given": "Dennis",
+        "family": "Tenen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grant",
+        "family": "Wythoff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Programming Historian",
+    "language": "en",
+    "editor": [
+      {
+        "given": "Fred",
+        "family": "Gibbs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          3,
+          19
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.46430/phen0041",
+    "ISSN": "2397-2068",
+    "id": "tenen2014"
+  },
+  {
+    "publisher": "University of Sussex",
+    "issue": "1",
+    "abstract": "<jats:p>En este tutorial aprenderás lo básico de Markdown—una sintaxis de marcado para texto plano que es fácil de leer y de escribir así como Pandoc, una herramienta de línea de comandos que convierte el texto plano en varios tipos de archivos bellamente formateados: PDF, .docx, HTML, LaTeX, presentaciones de diapositivas y más.</jats:p>",
+    "DOI": "10.46430/phes0008",
+    "type": "article-journal",
+    "title": "Escritura sostenible en texto plano usando Pandoc y Markdown",
+    "author": [
+      {
+        "given": "Dennis",
+        "family": "Tenen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grant",
+        "family": "Wythoff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Programming Historian en español",
+    "language": "es",
+    "translator": [
+      {
+        "given": "Víctor",
+        "family": "Gayol",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "translator"
+          }
+        ]
+      }
+    ],
+    "editor": [
+      {
+        "given": "Fred",
+        "family": "Gibbs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      },
+      {
+        "given": "Maria José",
+        "family": "Afanador-Llach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          4
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.46430/phes0008",
+    "ISSN": "2517-5769",
+    "id": "tenen2017"
+  },
+  {
+    "publisher": "University of Sussex",
+    "issue": "2",
+    "abstract": "<jats:p>Cette leçon vous apprendra les notions de base de Markdown, une syntaxe de balisage facile à lire et écrire, ainsi que Pandoc, un outil en ligne de commande qui permet de convertir du texte brut en différents types de fichiers bien formatés: PDF, .docx, HTML, LaTeX, diaporama, et plus encore.</jats:p>",
+    "DOI": "10.46430/phfr0013",
+    "type": "article-journal",
+    "title": "Rédaction durable avec Pandoc et Markdown",
+    "author": [
+      {
+        "given": "Dennis",
+        "family": "Tenen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grant",
+        "family": "Wythoff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Programming Historian en français",
+    "language": "fr",
+    "translator": [
+      {
+        "given": "Marie-Christine",
+        "family": "Boucher",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "translator"
+          }
+        ]
+      }
+    ],
+    "editor": [
+      {
+        "given": "Fred",
+        "family": "Gibbs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      },
+      {
+        "given": "Sofia",
+        "family": "Papastamkou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          9
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.46430/phfr0013",
+    "ISSN": "2631-9462",
+    "id": "tenen2020"
+  },
+  {
+    "publisher": "University of Sussex",
+    "issue": "2",
+    "abstract": "<jats:p>Neste tutorial, você aprenderá primeiro o básico do Markdown - uma sintaxe de marcação fácil de ler e escrever para texto simples - bem como Pandoc, uma ferramenta de linha de comando que converte texto simples em vários tipos de ficheiros formatados: PDF, docx, HTML, LaTeX, apresentação de slides e muito mais.</jats:p>",
+    "DOI": "10.46430/phpt0036",
+    "type": "article-journal",
+    "title": "Autoria Sustentável em Texto Simples usando Pandoc e Markdown",
+    "author": [
+      {
+        "given": "Dennis",
+        "family": "Tenen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grant",
+        "family": "Wythoff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": "Programming Historian em português",
+    "language": "pt",
+    "translator": [
+      {
+        "given": "Gabriela",
+        "family": "Kucuruza",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "translator"
+          }
+        ]
+      }
+    ],
+    "editor": [
+      {
+        "given": "Fred",
+        "family": "Gibbs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      },
+      {
+        "given": "Jimmy",
+        "family": "Medeiros",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "editor"
+          }
+        ]
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          27
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.46430/phpt0036",
+    "ISSN": "2753-9296",
+    "id": "tenen2022"
+  },
+  {
+    "publisher": "Front Matter",
+    "abstract": "<jats:p>&lt;em&gt; Billet traduit par &lt;em&gt; ✏️ Alain Borel &lt;/em&gt; , &lt;/em&gt; ✏️ &lt;em&gt; Laure Mellifluo &lt;/em&gt; et &lt;em&gt; ✏️ &lt;em&gt; Raphaël Grolimund &lt;/em&gt; &lt;/em&gt; Vendredi 9 août, l'équipe de Zotero annonçait la sortie officielle de Zotero 7 sur son blog: https://www.zotero.org/blog/zotero-7/. Nous avons traduit ce billet en français.</jats:p>",
+    "DOI": "10.59350/tqqdg-jgt80",
+    "type": "post-weblog",
+    "title": "Zotero 7: Zotero, remanié",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          20
+        ]
+      ]
+    },
+    "URL": "http://dx.doi.org/10.59350/tqqdg-jgt80",
+    "language": "fr",
+    "id": "tqqdg-jgt80"
+  }
+]

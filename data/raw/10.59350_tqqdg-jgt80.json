@@ -1,0 +1,206 @@
+{
+ "institution": [
+  {
+   "name": "Front Matter"
+  }
+ ],
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    11
+   ]
+  ],
+  "date-time": "2026-11-11T09:36:35Z",
+  "timestamp": 1794389795087,
+  "version": "4.9.0"
+ },
+ "posted": {
+  "date-parts": [
+   [
+    2024,
+    8,
+    20
+   ]
+  ]
+ },
+ "group-title": "Le blog Zotero francophone",
+ "reference-count": 0,
+ "publisher": "Front Matter",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      20
+     ]
+    ],
+    "date-time": "2024-08-20T00:00:00Z",
+    "timestamp": 1724112000000
+   },
+   "content-version": "vor",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+   "start": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      20
+     ]
+    ],
+    "date-time": "2024-08-20T00:00:00Z",
+    "timestamp": 1724112000000
+   },
+   "content-version": "tdm",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>&lt;em&gt; Billet traduit par &lt;em&gt; ✏️ Alain Borel &lt;/em&gt; , &lt;/em&gt; ✏️ &lt;em&gt; Laure Mellifluo &lt;/em&gt; et &lt;em&gt; ✏️ &lt;em&gt; Raphaël Grolimund &lt;/em&gt; &lt;/em&gt; Vendredi 9 août, l'équipe de Zotero annonçait la sortie officielle de Zotero 7 sur son blog: https://www.zotero.org/blog/zotero-7/. Nous avons traduit ce billet en français.</jats:p>",
+ "DOI": "10.59350/tqqdg-jgt80",
+ "type": "posted-content",
+ "created": {
+  "date-parts": [
+   [
+    2024,
+    8,
+    20
+   ]
+  ],
+  "date-time": "2024-08-20T09:33:33Z",
+  "timestamp": 1724146413000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Zotero 7: Zotero, remanié",
+ "prefix": "10.59350",
+ "author": [
+  {
+   "name": "Collectif",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "31795",
+ "container-title": [],
+ "original-title": [],
+ "link": [
+  {
+   "URL": "https://zotero.hypotheses.org/5027",
+   "content-type": "text/html",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://api.rogue-scholar.org/posts/10.59350/tqqdg-jgt80.md",
+   "content-type": "text/plain",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://rogue-scholar.org/api/records/wcxp2-9b892/files/10.59350_tqqdg-jgt80.pdf/content",
+   "content-type": "application/pdf",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://api.rogue-scholar.org/posts/10.59350/tqqdg-jgt80.epub",
+   "content-type": "application/epub+zip",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://api.rogue-scholar.org/posts/10.59350/tqqdg-jgt80.xml",
+   "content-type": "application/xml",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://api.rogue-scholar.org/posts/10.59350/tqqdg-jgt80.md",
+   "content-type": "text/markdown",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  }
+ ],
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    11
+   ]
+  ],
+  "date-time": "2026-11-11T08:33:40Z",
+  "timestamp": 1794386020000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://zotero.hypotheses.org/5027"
+  }
+ },
+ "subtitle": [],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2024,
+    8,
+    20
+   ]
+  ]
+ },
+ "references-count": 0,
+ "version": {
+  "version": "v1"
+ },
+ "URL": "http://dx.doi.org/10.59350/tqqdg-jgt80",
+ "relation": {
+  "is-version-of": [
+   {
+    "id-type": "doi",
+    "id": "10.59350/8my7k-b7112",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "10.59350/8my7k-b7112",
+    "asserted-by": "object"
+   }
+  ],
+  "is-part-of": [
+   {
+    "id-type": "doi",
+    "id": "10.59350/zotero_fr",
+    "asserted-by": "subject"
+   }
+  ]
+ },
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2024,
+    8,
+    20
+   ]
+  ]
+ },
+ "subtype": "blog"
+}

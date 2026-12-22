@@ -1,0 +1,205 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    15
+   ]
+  ],
+  "date-time": "2026-11-15T06:50:32Z",
+  "timestamp": 1794725432365,
+  "version": "4.9.1"
+ },
+ "reference-count": 0,
+ "publisher": "Yale University Press",
+ "isbn-type": [
+  {
+   "value": "9780300168495",
+   "type": "electronic"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "published-print": {
+  "date-parts": [
+   [
+    2017,
+    12,
+    31
+   ]
+  ]
+ },
+ "DOI": "10.12987/9780300168495",
+ "type": "edited-book",
+ "created": {
+  "date-parts": [
+   [
+    2022,
+    1,
+    20
+   ]
+  ],
+  "date-time": "2022-01-20T11:23:27Z",
+  "timestamp": 1642677807000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 20,
+ "title": "Too Much to Know",
+ "prefix": "10.12987",
+ "author": [
+  {
+   "given": "Ann M.",
+   "family": "Blair",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "5164",
+ "published-online": {
+  "date-parts": [
+   [
+    2017,
+    12,
+    14
+   ]
+  ]
+ },
+ "container-title": [],
+ "original-title": [],
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    6,
+    5
+   ]
+  ],
+  "date-time": "2026-06-05T13:43:45Z",
+  "timestamp": 1780667025000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://www.degruyterbrill.com/document/doi/10.12987/9780300168495/html"
+  }
+ },
+ "subtitle": [
+  "Managing Scholarly Information before the Modern Age"
+ ],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2017,
+    12,
+    14
+   ]
+  ]
+ },
+ "ISBN": [
+  "9780300168495"
+ ],
+ "references-count": 0,
+ "alternative-id": [
+  "10.12987/9780300168495"
+ ],
+ "URL": "http://dx.doi.org/10.12987/9780300168495",
+ "relation": {
+  "has-part": [
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-012",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-009",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-005",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-003",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-006",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-004",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-011",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-001",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-002",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-fm",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-toc",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-007",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-013",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-010",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.12987/9780300168495-008",
+    "asserted-by": "subject"
+   }
+  ]
+ },
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2017,
+    12,
+    14
+   ]
+  ]
+ }
+}

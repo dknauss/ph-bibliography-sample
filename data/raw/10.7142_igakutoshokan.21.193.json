@@ -1,0 +1,118 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2022,
+    4,
+    4
+   ]
+  ],
+  "date-time": "2022-04-04T02:24:52Z",
+  "timestamp": 1649039092421
+ },
+ "reference-count": 0,
+ "publisher": "Japan Medical Library Association",
+ "issue": "3-4",
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "published-print": {
+  "date-parts": [
+   [
+    1974
+   ]
+  ]
+ },
+ "DOI": "10.7142/igakutoshokan.21.193",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2012,
+    1,
+    13
+   ]
+  ],
+  "date-time": "2012-01-13T05:26:20Z",
+  "timestamp": 1326432380000
+ },
+ "page": "193-201",
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Bibliographies of Medical Books",
+ "prefix": "10.7142",
+ "volume": "21",
+ "author": [
+  {
+   "given": "Hayao",
+   "family": "IWAMOTO",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "role": "author",
+     "vocabulary": "crossref"
+    }
+   ]
+  }
+ ],
+ "member": "4133",
+ "container-title": "Igaku Toshokan",
+ "original-title": [
+  "医学書の書誌"
+ ],
+ "language": "ja",
+ "deposited": {
+  "date-parts": [
+   [
+    2021,
+    5,
+    20
+   ]
+  ],
+  "date-time": "2021-05-20T19:31:52Z",
+  "timestamp": 1621539112000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "http://www.jstage.jst.go.jp/article/igakutoshokan1954/21/3-4/21_3-4_193/_article/-char/ja/"
+  }
+ },
+ "subtitle": [],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    1974
+   ]
+  ]
+ },
+ "references-count": 0,
+ "journal-issue": {
+  "issue": "3-4",
+  "published-print": {
+   "date-parts": [
+    [
+     1974
+    ]
+   ]
+  }
+ },
+ "URL": "http://dx.doi.org/10.7142/igakutoshokan.21.193",
+ "relation": {},
+ "ISSN": [
+  "0445-2429",
+  "1884-5622"
+ ],
+ "subject": [],
+ "container-title-short": "Igaku Toshokan",
+ "published": {
+  "date-parts": [
+   [
+    1974
+   ]
+  ]
+ }
+}

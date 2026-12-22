@@ -1,0 +1,110 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    14
+   ]
+  ],
+  "date-time": "2026-11-14T11:34:04Z",
+  "timestamp": 1794656044038,
+  "version": "4.9.1"
+ },
+ "edition-number": "0",
+ "reference-count": 0,
+ "publisher": "Routledge",
+ "isbn-type": [
+  {
+   "value": "9780203051238",
+   "type": "electronic"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "published-print": {
+  "date-parts": [
+   [
+    2012,
+    11,
+    12
+   ]
+  ]
+ },
+ "DOI": "10.4324/9780203051238-6",
+ "type": "book-chapter",
+ "created": {
+  "date-parts": [
+   [
+    2020,
+    12,
+    21
+   ]
+  ],
+  "date-time": "2020-12-21T10:06:59Z",
+  "timestamp": 1608545219000
+ },
+ "page": "45-64",
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Metadata and Bibliographic Control: Soul-Mates or Two Solitudes?",
+ "prefix": "10.4324",
+ "member": "301",
+ "container-title": "Metadata",
+ "original-title": [],
+ "language": "en",
+ "deposited": {
+  "date-parts": [
+   [
+    2020,
+    12,
+    21
+   ]
+  ],
+  "date-time": "2020-12-21T10:07:01Z",
+  "timestamp": 1608545221000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://www.taylorfrancis.com/books/9781136435843/chapters/10.4324/9780203051238-6"
+  }
+ },
+ "subtitle": [],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2012,
+    11,
+    12
+   ]
+  ]
+ },
+ "ISBN": [
+  "9780203051238"
+ ],
+ "references-count": 0,
+ "URL": "http://dx.doi.org/10.4324/9780203051238-6",
+ "relation": {
+  "is-part-of": [
+   {
+    "id-type": "doi",
+    "id": "https://doi.org/10.4324/9780203051238",
+    "asserted-by": "object"
+   }
+  ]
+ },
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2012,
+    11,
+    12
+   ]
+  ]
+ }
+}

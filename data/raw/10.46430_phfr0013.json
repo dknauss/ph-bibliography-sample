@@ -1,0 +1,209 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    10,
+    2
+   ]
+  ],
+  "date-time": "2026-10-02T08:58:28Z",
+  "timestamp": 1790931508972,
+  "version": "4.1.0"
+ },
+ "reference-count": 0,
+ "publisher": "University of Sussex",
+ "issue": "2",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2020,
+      9,
+      9
+     ]
+    ],
+    "date-time": "2020-09-09T00:00:00Z",
+    "timestamp": 1599609600000
+   },
+   "content-version": "unspecified",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/deed.fr"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>Cette leçon vous apprendra les notions de base de Markdown, une syntaxe de balisage facile à lire et écrire, ainsi que Pandoc, un outil en ligne de commande qui permet de convertir du texte brut en différents types de fichiers bien formatés: PDF, .docx, HTML, LaTeX, diaporama, et plus encore.</jats:p>",
+ "DOI": "10.46430/phfr0013",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2020,
+    11,
+    5
+   ]
+  ],
+  "date-time": "2020-11-05T01:52:49Z",
+  "timestamp": 1604541169000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Rédaction durable avec Pandoc et Markdown",
+ "prefix": "10.46430",
+ "author": [
+  {
+   "given": "Dennis",
+   "family": "Tenen",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Grant",
+   "family": "Wythoff",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "8707",
+ "published-online": {
+  "date-parts": [
+   [
+    2020,
+    9,
+    9
+   ]
+  ]
+ },
+ "container-title": "Programming Historian en français",
+ "original-title": [
+  "Sustainable Authorship in Plain Text using Pandoc and Markdown"
+ ],
+ "contributor": [
+  {
+   "given": "Arthur",
+   "family": "Perret",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "reviewer"
+    }
+   ]
+  }
+ ],
+ "language": "fr",
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    10,
+    2
+   ]
+  ],
+  "date-time": "2026-10-02T08:52:35Z",
+  "timestamp": 1790931155000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown"
+  }
+ },
+ "subtitle": [],
+ "translator": [
+  {
+   "given": "Marie-Christine",
+   "family": "Boucher",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "translator"
+    }
+   ]
+  }
+ ],
+ "editor": [
+  {
+   "given": "Fred",
+   "family": "Gibbs",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  },
+  {
+   "given": "Sofia",
+   "family": "Papastamkou",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  }
+ ],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2020,
+    9,
+    9
+   ]
+  ]
+ },
+ "references-count": 0,
+ "journal-issue": {
+  "issue": "2",
+  "published-online": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ "alternative-id": [
+  "redaction-durable-avec-pandoc-et-markdown"
+ ],
+ "URL": "http://dx.doi.org/10.46430/phfr0013",
+ "relation": {},
+ "ISSN": [
+  "2631-9462"
+ ],
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2020,
+    9,
+    9
+   ]
+  ]
+ }
+}

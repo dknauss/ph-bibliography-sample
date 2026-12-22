@@ -1,0 +1,221 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    22
+   ]
+  ],
+  "date-time": "2026-12-22T11:59:08Z",
+  "timestamp": 1797940748924,
+  "version": "4.11.3"
+ },
+ "reference-count": 0,
+ "publisher": "University of Sussex",
+ "issue": "2",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2022,
+      11,
+      27
+     ]
+    ],
+    "date-time": "2022-11-27T00:00:00Z",
+    "timestamp": 1669507200000
+   },
+   "content-version": "unspecified",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/deed.pt"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>Neste tutorial, você aprenderá primeiro o básico do Markdown - uma sintaxe de marcação fácil de ler e escrever para texto simples - bem como Pandoc, uma ferramenta de linha de comando que converte texto simples em vários tipos de ficheiros formatados: PDF, docx, HTML, LaTeX, apresentação de slides e muito mais.</jats:p>",
+ "DOI": "10.46430/phpt0036",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2022,
+    12,
+    20
+   ]
+  ],
+  "date-time": "2022-12-20T01:29:34Z",
+  "timestamp": 1671499774000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 1,
+ "title": "Autoria Sustentável em Texto Simples usando Pandoc e Markdown",
+ "prefix": "10.46430",
+ "author": [
+  {
+   "given": "Dennis",
+   "family": "Tenen",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Grant",
+   "family": "Wythoff",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "8707",
+ "published-online": {
+  "date-parts": [
+   [
+    2022,
+    11,
+    27
+   ]
+  ]
+ },
+ "container-title": "Programming Historian em português",
+ "original-title": [
+  "Sustainable Authorship in Plain Text using Pandoc and Markdown"
+ ],
+ "contributor": [
+  {
+   "given": "Daniel Bonatto",
+   "family": "Seco",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "reviewer"
+    }
+   ]
+  },
+  {
+   "given": "André",
+   "family": "Salvo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "reviewer"
+    }
+   ]
+  }
+ ],
+ "language": "pt",
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    22
+   ]
+  ],
+  "date-time": "2026-12-22T11:04:30Z",
+  "timestamp": 1797937470000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://programminghistorian.org/pt/licoes/autoria-sustentavel-texto-simples-pandoc-markdown"
+  }
+ },
+ "subtitle": [],
+ "translator": [
+  {
+   "given": "Gabriela",
+   "family": "Kucuruza",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "translator"
+    }
+   ]
+  }
+ ],
+ "editor": [
+  {
+   "given": "Fred",
+   "family": "Gibbs",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  },
+  {
+   "given": "Jimmy",
+   "family": "Medeiros",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  }
+ ],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2022,
+    11,
+    27
+   ]
+  ]
+ },
+ "references-count": 0,
+ "journal-issue": {
+  "issue": "2",
+  "published-online": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  }
+ },
+ "alternative-id": [
+  "autoria-sustentavel-texto-simples-pandoc-markdown"
+ ],
+ "URL": "http://dx.doi.org/10.46430/phpt0036",
+ "relation": {},
+ "ISSN": [
+  "2753-9296"
+ ],
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2022,
+    11,
+    27
+   ]
+  ]
+ }
+}

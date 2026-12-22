@@ -1,0 +1,221 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    18
+   ]
+  ],
+  "date-time": "2026-12-18T07:05:23Z",
+  "timestamp": 1797577523913,
+  "version": "4.11.3"
+ },
+ "reference-count": 0,
+ "publisher": "University of Sussex",
+ "issue": "1",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2017,
+      4,
+      4
+     ]
+    ],
+    "date-time": "2017-04-04T00:00:00Z",
+    "timestamp": 1491264000000
+   },
+   "content-version": "unspecified",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/deed.es"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>En este tutorial aprenderás lo básico de Markdown—una sintaxis de marcado para texto plano que es fácil de leer y de escribir así como Pandoc, una herramienta de línea de comandos que convierte el texto plano en varios tipos de archivos bellamente formateados: PDF, .docx, HTML, LaTeX, presentaciones de diapositivas y más.</jats:p>",
+ "DOI": "10.46430/phes0008",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2020,
+    5,
+    13
+   ]
+  ],
+  "date-time": "2020-05-13T15:59:04Z",
+  "timestamp": 1589385544000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Escritura sostenible en texto plano usando Pandoc y Markdown",
+ "prefix": "10.46430",
+ "author": [
+  {
+   "given": "Dennis",
+   "family": "Tenen",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Grant",
+   "family": "Wythoff",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "8707",
+ "published-online": {
+  "date-parts": [
+   [
+    2017,
+    4,
+    4
+   ]
+  ]
+ },
+ "container-title": "Programming Historian en español",
+ "original-title": [
+  "Sustainable Authorship in Plain Text using Pandoc and Markdown"
+ ],
+ "contributor": [
+  {
+   "given": "Antonio Rojas",
+   "family": "Castro",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "reviewer"
+    }
+   ]
+  },
+  {
+   "given": "Maria José",
+   "family": "Afanador-Llach",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "reviewer"
+    }
+   ]
+  }
+ ],
+ "language": "es",
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    18
+   ]
+  ],
+  "date-time": "2026-12-18T06:57:33Z",
+  "timestamp": 1797577053000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://programminghistorian.org/es/lecciones/escritura-sostenible-usando-pandoc-y-markdown"
+  }
+ },
+ "subtitle": [],
+ "translator": [
+  {
+   "given": "Víctor",
+   "family": "Gayol",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "translator"
+    }
+   ]
+  }
+ ],
+ "editor": [
+  {
+   "given": "Fred",
+   "family": "Gibbs",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  },
+  {
+   "given": "Maria José",
+   "family": "Afanador-Llach",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  }
+ ],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2017,
+    4,
+    4
+   ]
+  ]
+ },
+ "references-count": 0,
+ "journal-issue": {
+  "issue": "1",
+  "published-online": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  }
+ },
+ "alternative-id": [
+  "escritura-sostenible-usando-pandoc-y-markdown"
+ ],
+ "URL": "http://dx.doi.org/10.46430/phes0008",
+ "relation": {},
+ "ISSN": [
+  "2517-5769"
+ ],
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2017,
+    4,
+    4
+   ]
+  ]
+ }
+}

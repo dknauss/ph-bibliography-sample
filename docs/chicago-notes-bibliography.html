@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sample bibliography (chicago-notes-bibliography)</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <style>
+  /* Georgia for Latin text, a matching serif for Japanese, so entries
+     marked lang="ja" don't switch to the browser's sans-serif default. */
+  body, #refs [lang] { font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://doi.org/10.12987/9780300168495","@type":"Book","author":[{"@type":"Person","familyName":"Blair","givenName":"Ann M.","name":"Ann M. Blair"}],"datePublished":"2017-12-14","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.12987/9780300168495"},"isbn":"9780300168495","name":"Too Much to Know","publisher":{"@type":"Organization","name":"Yale University Press"},"url":"http://dx.doi.org/10.12987/9780300168495"},{"@id":"https://doi.org/10.4324/9781315829661-29","@type":"Chapter","datePublished":"2014-10-29","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.4324/9781315829661-29"},"inLanguage":"en","isPartOf":{"@type":"Book","isbn":"9781315829661","name":"The FRBR Family of Conceptual Models"},"name":"FRBR and Linked Data: Connecting FRBR and Linked Data","pagination":"419-432","publisher":{"@type":"Organization","name":"Routledge"},"url":"http://dx.doi.org/10.4324/9781315829661-29"},{"@id":"https://doi.org/10.2307/2505502","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"Grafton","givenName":"Anthony","name":"Anthony Grafton"}],"datePublished":"1994-12","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.2307/2505502"},"isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"PublicationVolume","isPartOf":{"@type":"Periodical","issn":"0018-2656","name":"History and Theory"},"volumeNumber":"33"},"issueNumber":"4"},"name":"The Footnote from De Thou to Ranke","pagination":"53","publisher":{"@type":"Organization","name":"Wiley"},"url":"http://dx.doi.org/10.2307/2505502"},{"@id":"https://doi.org/10.7142/igakutoshokan.21.193","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"IWAMOTO","givenName":"Hayao","name":"IWAMOTOHayao"}],"datePublished":"1974","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.7142/igakutoshokan.21.193"},"inLanguage":"ja","isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"PublicationVolume","isPartOf":{"@type":"Periodical","issn":"0445-2429","name":"Igaku Toshokan"},"volumeNumber":"21"},"issueNumber":"3-4"},"name":"Bibliographies of Medical Books","pagination":"193-201","publisher":{"@type":"Organization","name":"Japan Medical Library Association"},"url":"http://dx.doi.org/10.7142/igakutoshokan.21.193"},{"@id":"https://doi.org/10.59350/zwdq7-waa43","@type":"BlogPosting","author":[{"@type":"Person","familyName":"Karcher","givenName":"Sebastian","name":"Sebastian Karcher"}],"datePublished":"2020-07-11","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.59350/zwdq7-waa43"},"name":"Seeking Public Comment on CSL 1.0.2 Release","publisher":{"@type":"Organization","name":"Front Matter"},"url":"http://dx.doi.org/10.59350/zwdq7-waa43"},{"@id":"https://doi.org/10.4324/9780203051238-6","@type":"Chapter","datePublished":"2012-11-12","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.4324/9780203051238-6"},"inLanguage":"en","isPartOf":{"@type":"Book","isbn":"9780203051238","name":"Metadata"},"name":"Metadata and Bibliographic Control: Soul-Mates or Two Solitudes?","pagination":"45-64","publisher":{"@type":"Organization","name":"Routledge"},"url":"http://dx.doi.org/10.4324/9780203051238-6"},{"@id":"https://doi.org/10.59350/c3wkh-25d98","@type":"BlogPosting","author":[{"@type":"Person","familyName":"Puschmann","givenName":"Cornelius","name":"Cornelius Puschmann"}],"datePublished":"2009-04-08","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.59350/c3wkh-25d98"},"inLanguage":"de","name":"Digitale Geisteswissenschaften in Deutschland?","publisher":{"@type":"Organization","name":"Front Matter"},"url":"http://dx.doi.org/10.59350/c3wkh-25d98"},{"@id":"https://doi.org/10.46430/phpt0036","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"Tenen","givenName":"Dennis","name":"Dennis Tenen"},{"@type":"Person","familyName":"Wythoff","givenName":"Grant","name":"Grant Wythoff"}],"datePublished":"2022-11-27","editor":[{"@type":"Person","familyName":"Gibbs","givenName":"Fred","name":"Fred Gibbs"},{"@type":"Person","familyName":"Medeiros","givenName":"Jimmy","name":"Jimmy Medeiros"}],"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.46430/phpt0036"},"inLanguage":"pt","isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"Periodical","issn":"2753-9296","name":"Programming Historian em português"},"issueNumber":"2"},"name":"Autoria Sustentável em Texto Simples usando Pandoc e Markdown","publisher":{"@type":"Organization","name":"University of Sussex"},"translator":[{"@type":"Person","familyName":"Kucuruza","givenName":"Gabriela","name":"Gabriela Kucuruza"}],"url":"http://dx.doi.org/10.46430/phpt0036"},{"@id":"https://doi.org/10.46430/phes0008","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"Tenen","givenName":"Dennis","name":"Dennis Tenen"},{"@type":"Person","familyName":"Wythoff","givenName":"Grant","name":"Grant Wythoff"}],"datePublished":"2017-04-04","editor":[{"@type":"Person","familyName":"Gibbs","givenName":"Fred","name":"Fred Gibbs"},{"@type":"Person","familyName":"Afanador-Llach","givenName":"Maria José","name":"Maria José Afanador-Llach"}],"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.46430/phes0008"},"inLanguage":"es","isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"Periodical","issn":"2517-5769","name":"Programming Historian en español"},"issueNumber":"1"},"name":"Escritura sostenible en texto plano usando Pandoc y Markdown","publisher":{"@type":"Organization","name":"University of Sussex"},"translator":[{"@type":"Person","familyName":"Gayol","givenName":"Víctor","name":"Víctor Gayol"}],"url":"http://dx.doi.org/10.46430/phes0008"},{"@id":"https://doi.org/10.46430/phfr0013","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"Tenen","givenName":"Dennis","name":"Dennis Tenen"},{"@type":"Person","familyName":"Wythoff","givenName":"Grant","name":"Grant Wythoff"}],"datePublished":"2020-09-09","editor":[{"@type":"Person","familyName":"Gibbs","givenName":"Fred","name":"Fred Gibbs"},{"@type":"Person","familyName":"Papastamkou","givenName":"Sofia","name":"Sofia Papastamkou"}],"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.46430/phfr0013"},"inLanguage":"fr","isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"Periodical","issn":"2631-9462","name":"Programming Historian en français"},"issueNumber":"2"},"name":"Rédaction durable avec Pandoc et Markdown","publisher":{"@type":"Organization","name":"University of Sussex"},"translator":[{"@type":"Person","familyName":"Boucher","givenName":"Marie-Christine","name":"Marie-Christine Boucher"}],"url":"http://dx.doi.org/10.46430/phfr0013"},{"@id":"https://doi.org/10.46430/phen0041","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"Tenen","givenName":"Dennis","name":"Dennis Tenen"},{"@type":"Person","familyName":"Wythoff","givenName":"Grant","name":"Grant Wythoff"}],"datePublished":"2014-03-19","editor":[{"@type":"Person","familyName":"Gibbs","givenName":"Fred","name":"Fred Gibbs"}],"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.46430/phen0041"},"inLanguage":"en","isPartOf":{"@type":"PublicationIssue","isPartOf":{"@type":"Periodical","issn":"2397-2068","name":"Programming Historian"},"issueNumber":"3"},"name":"Sustainable Authorship in Plain Text using Pandoc and Markdown","publisher":{"@type":"Organization","name":"University of Sussex"},"url":"http://dx.doi.org/10.46430/phen0041"},{"@id":"https://doi.org/10.59350/tqqdg-jgt80","@type":"BlogPosting","datePublished":"2024-08-20","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.59350/tqqdg-jgt80"},"inLanguage":"fr","name":"Zotero 7: Zotero, remanié","publisher":{"@type":"Organization","name":"Front Matter"},"url":"http://dx.doi.org/10.59350/tqqdg-jgt80"},{"@id":"https://doi.org/10.1241/johokanri.53.704","@type":"ScholarlyArticle","author":[{"@type":"Person","familyName":"芳鐘","givenName":"冬樹","name":"芳鐘冬樹"}],"datePublished":"2011","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1241/johokanri.53.704"},"inLanguage":"ja","isPartOf":{"@type":"PublicationVolume","isPartOf":{"@type":"Periodical","issn":"00217298","name":"情報管理"},"volumeNumber":"53"},"name":"計量書誌学研究の動向　計量書誌学的指標","pagination":"704-708","publisher":{"@type":"Organization","name":"国立研究開発法人 科学技術振興機構"},"url":"https://doi.org/10.1241/johokanri.53.704"}]}</script>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Sample: a bibliography that reference managers can
+import</h1>
+</header>
+<p>This page is built from one data file,
+<code>data/bibliography.json</code>, by Pandoc and a citation style.
+Every entry below also carries its data in two machine-readable forms: a
+COinS span, which Zotero’s browser connector reads, and a schema.org
+JSON-LD block in the page head, which search engines read.</p>
+<p>The records came from Crossref through the DOI system, as Crossref
+publishes them, with only the changes that
+<code>tools/normalize.py</code> prints. They include entries in English,
+French, Spanish, Portuguese, German, and Japanese; journal articles, a
+book, book chapters, and blog posts; and some of the errors that
+published metadata carries, such as chapters without authors and a
+monograph that Crossref registers as an edited book.</p>
+<h1 class="unnumbered" id="bibliography">Bibliography</h1>
+<div id="refs" class="references csl-bib-body hanging-indent"
+role="list">
+<div id="ref-blair2017" class="csl-entry" role="listitem">
+Blair, Ann M. <em>Too Much to Know</em>. Yale University Press, 2017. <a
+href="https://doi.org/10.12987/9780300168495">https://doi.org/10.12987/9780300168495</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Too%20Much%20to%20Know&amp;rft.pub=Yale%20University%20Press&amp;rft.isbn=9780300168495&amp;rft.au=Blair%2C%20Ann%20M.&amp;rft.date=2017-12-14&amp;rft_id=info%3Adoi%2F10.12987%2F9780300168495&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.12987%2F9780300168495"></span>
+</div>
+<div id="ref-9781315829661-29" class="csl-entry" lang="en"
+role="listitem">
+<span>“FRBR and Linked Data: Connecting FRBR and Linked Data.”</span> In
+<em>The FRBR Family of Conceptual Models</em>. Routledge, 2014. <a
+href="https://doi.org/10.4324/9781315829661-29">https://doi.org/10.4324/9781315829661-29</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=FRBR%20and%20Linked%20Data%3A%20Connecting%20FRBR%20and%20Linked%20Data&amp;rft.btitle=The%20FRBR%20Family%20of%20Conceptual%20Models&amp;rft.pub=Routledge&amp;rft.isbn=9781315829661&amp;rft.date=2014-10-29&amp;rft.language=en&amp;rft_id=info%3Adoi%2F10.4324%2F9781315829661-29&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.4324%2F9781315829661-29"></span>
+</div>
+<div id="ref-grafton1994" class="csl-entry" role="listitem">
+Grafton, Anthony. <span>“The Footnote from De Thou to Ranke.”</span>
+<em>History and Theory</em> 33, no. 4 (1994): 53. <a
+href="https://doi.org/10.2307/2505502">https://doi.org/10.2307/2505502</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=The%20Footnote%20from%20De%20Thou%20to%20Ranke&amp;rft.jtitle=History%20and%20Theory&amp;rft.volume=33&amp;rft.issue=4&amp;rft.pages=53&amp;rft.issn=0018-2656&amp;rft.au=Grafton%2C%20Anthony&amp;rft.date=1994-12&amp;rft_id=info%3Adoi%2F10.2307%2F2505502&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.2307%2F2505502"></span>
+</div>
+<div id="ref-iwamoto1974" class="csl-entry" lang="ja" role="listitem">
+IWAMOTO, Hayao. <span>“Bibliographies of Medical Books.”</span>
+<em>Igaku Toshokan</em> 21, nos. 3-4 (1974): 193–201. <a
+href="https://doi.org/10.7142/igakutoshokan.21.193">https://doi.org/10.7142/igakutoshokan.21.193</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Bibliographies%20of%20Medical%20Books&amp;rft.jtitle=Igaku%20Toshokan&amp;rft.volume=21&amp;rft.issue=3-4&amp;rft.pages=193-201&amp;rft.issn=0445-2429&amp;rft.au=IWAMOTO%2C%20Hayao&amp;rft.date=1974&amp;rft.language=ja&amp;rft_id=info%3Adoi%2F10.7142%2Figakutoshokan.21.193&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.7142%2Figakutoshokan.21.193"></span>
+</div>
+<div id="ref-karcher2020" class="csl-entry" role="listitem">
+Karcher, Sebastian. <em>Seeking Public Comment on CSL 1.0.2
+Release</em>. Front Matter, July 11, 2020. <a
+href="https://doi.org/10.59350/zwdq7-waa43">https://doi.org/10.59350/zwdq7-waa43</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.title=Seeking%20Public%20Comment%20on%20CSL%201.0.2%20Release&amp;rft.type=post-weblog&amp;rft.creator=Sebastian%20Karcher&amp;rft.date=2020-07-11&amp;rft_id=info%3Adoi%2F10.59350%2Fzwdq7-waa43&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.59350%2Fzwdq7-waa43"></span>
+</div>
+<div id="ref-9780203051238-6" class="csl-entry" lang="en"
+role="listitem">
+<span>“Metadata and Bibliographic Control: Soul-Mates or Two
+Solitudes?”</span> In <em>Metadata</em>. Routledge, 2012. <a
+href="https://doi.org/10.4324/9780203051238-6">https://doi.org/10.4324/9780203051238-6</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Metadata%20and%20Bibliographic%20Control%3A%20Soul-Mates%20or%20Two%20Solitudes%3F&amp;rft.btitle=Metadata&amp;rft.pub=Routledge&amp;rft.isbn=9780203051238&amp;rft.date=2012-11-12&amp;rft.language=en&amp;rft_id=info%3Adoi%2F10.4324%2F9780203051238-6&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.4324%2F9780203051238-6"></span>
+</div>
+<div id="ref-puschmann2009" class="csl-entry" lang="de" role="listitem">
+Puschmann, Cornelius. <em>Digitale Geisteswissenschaften in
+Deutschland?</em> Front Matter, April 8, 2009. <a
+href="https://doi.org/10.59350/c3wkh-25d98">https://doi.org/10.59350/c3wkh-25d98</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.title=Digitale%20Geisteswissenschaften%20in%20Deutschland%3F&amp;rft.type=post-weblog&amp;rft.creator=Cornelius%20Puschmann&amp;rft.date=2009-04-08&amp;rft.language=de&amp;rft_id=info%3Adoi%2F10.59350%2Fc3wkh-25d98&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.59350%2Fc3wkh-25d98"></span>
+</div>
+<div id="ref-tenen2022" class="csl-entry" lang="pt" role="listitem">
+Tenen, Dennis, and Grant Wythoff. <span>“Autoria Sustentável em Texto
+Simples usando Pandoc e Markdown.”</span> Translated by Gabriela
+Kucuruza. <em>Programming Historian em português</em>, no. 2 (November
+2022). <a
+href="https://doi.org/10.46430/phpt0036">https://doi.org/10.46430/phpt0036</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Autoria%20Sustent%C3%A1vel%20em%20Texto%20Simples%20usando%20Pandoc%20e%20Markdown&amp;rft.jtitle=Programming%20Historian%20em%20portugu%C3%AAs&amp;rft.issue=2&amp;rft.issn=2753-9296&amp;rft.au=Tenen%2C%20Dennis&amp;rft.au=Wythoff%2C%20Grant&amp;rft.date=2022-11-27&amp;rft.language=pt&amp;rft_id=info%3Adoi%2F10.46430%2Fphpt0036&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.46430%2Fphpt0036"></span>
+</div>
+<div id="ref-tenen2017" class="csl-entry" lang="es" role="listitem">
+Tenen, Dennis, and Grant Wythoff. <span>“Escritura sostenible en texto
+plano usando Pandoc y Markdown.”</span> Translated by Víctor Gayol.
+<em>Programming Historian en español</em>, no. 1 (April 2017). <a
+href="https://doi.org/10.46430/phes0008">https://doi.org/10.46430/phes0008</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Escritura%20sostenible%20en%20texto%20plano%20usando%20Pandoc%20y%20Markdown&amp;rft.jtitle=Programming%20Historian%20en%20espa%C3%B1ol&amp;rft.issue=1&amp;rft.issn=2517-5769&amp;rft.au=Tenen%2C%20Dennis&amp;rft.au=Wythoff%2C%20Grant&amp;rft.date=2017-04-04&amp;rft.language=es&amp;rft_id=info%3Adoi%2F10.46430%2Fphes0008&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.46430%2Fphes0008"></span>
+</div>
+<div id="ref-tenen2020" class="csl-entry" lang="fr" role="listitem">
+Tenen, Dennis, and Grant Wythoff. <span>“Rédaction durable avec Pandoc
+et Markdown.”</span> Translated by Marie-Christine Boucher.
+<em>Programming Historian en français</em>, no. 2 (September 2020). <a
+href="https://doi.org/10.46430/phfr0013">https://doi.org/10.46430/phfr0013</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=R%C3%A9daction%20durable%20avec%20Pandoc%20et%20Markdown&amp;rft.jtitle=Programming%20Historian%20en%20fran%C3%A7ais&amp;rft.issue=2&amp;rft.issn=2631-9462&amp;rft.au=Tenen%2C%20Dennis&amp;rft.au=Wythoff%2C%20Grant&amp;rft.date=2020-09-09&amp;rft.language=fr&amp;rft_id=info%3Adoi%2F10.46430%2Fphfr0013&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.46430%2Fphfr0013"></span>
+</div>
+<div id="ref-tenen2014" class="csl-entry" lang="en" role="listitem">
+Tenen, Dennis, and Grant Wythoff. <span>“Sustainable Authorship in Plain
+Text Using Pandoc and Markdown.”</span> <em>Programming Historian</em>,
+no. 3 (March 2014). <a
+href="https://doi.org/10.46430/phen0041">https://doi.org/10.46430/phen0041</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Sustainable%20Authorship%20in%20Plain%20Text%20using%20Pandoc%20and%20Markdown&amp;rft.jtitle=Programming%20Historian&amp;rft.issue=3&amp;rft.issn=2397-2068&amp;rft.au=Tenen%2C%20Dennis&amp;rft.au=Wythoff%2C%20Grant&amp;rft.date=2014-03-19&amp;rft.language=en&amp;rft_id=info%3Adoi%2F10.46430%2Fphen0041&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.46430%2Fphen0041"></span>
+</div>
+<div id="ref-tqqdg-jgt80" class="csl-entry" lang="fr" role="listitem">
+<em>Zotero 7: Zotero, remanié</em>. Front Matter, August 20, 2024. <a
+href="https://doi.org/10.59350/tqqdg-jgt80">https://doi.org/10.59350/tqqdg-jgt80</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.title=Zotero%207%3A%20Zotero%2C%20remani%C3%A9&amp;rft.type=post-weblog&amp;rft.date=2024-08-20&amp;rft.language=fr&amp;rft_id=info%3Adoi%2F10.59350%2Ftqqdg-jgt80&amp;rft_id=http%3A%2F%2Fdx.doi.org%2F10.59350%2Ftqqdg-jgt80"></span>
+</div>
+<div id="ref-johokanri53704" class="csl-entry" lang="ja"
+role="listitem">
+芳鐘冬樹. <span>“計量書誌学研究の動向　計量書誌学的指標.”</span>
+情報管理 53 (2011): 704–8. <a
+href="https://doi.org/10.1241/johokanri.53.704">https://doi.org/10.1241/johokanri.53.704</a>.<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=%E8%A8%88%E9%87%8F%E6%9B%B8%E8%AA%8C%E5%AD%A6%E7%A0%94%E7%A9%B6%E3%81%AE%E5%8B%95%E5%90%91%E3%80%80%E8%A8%88%E9%87%8F%E6%9B%B8%E8%AA%8C%E5%AD%A6%E7%9A%84%E6%8C%87%E6%A8%99&amp;rft.jtitle=%E6%83%85%E5%A0%B1%E7%AE%A1%E7%90%86&amp;rft.volume=53&amp;rft.pages=704-708&amp;rft.issn=00217298&amp;rft.au=%E8%8A%B3%E9%90%98%2C%20%E5%86%AC%E6%A8%B9&amp;rft.date=2011&amp;rft.language=ja&amp;rft_id=info%3Adoi%2F10.1241%2Fjohokanri.53.704&amp;rft_id=https%3A%2F%2Fdoi.org%2F10.1241%2Fjohokanri.53.704"></span>
+</div>
+</div>
+</body>
+</html>

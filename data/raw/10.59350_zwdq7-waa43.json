@@ -1,0 +1,183 @@
+{
+ "institution": [
+  {
+   "name": "Front Matter"
+  }
+ ],
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    11
+   ]
+  ],
+  "date-time": "2026-11-11T08:24:50Z",
+  "timestamp": 1794385490037,
+  "version": "4.9.0"
+ },
+ "posted": {
+  "date-parts": [
+   [
+    2020,
+    7,
+    11
+   ]
+  ]
+ },
+ "group-title": "Citation Style Language",
+ "reference-count": 0,
+ "publisher": "Front Matter",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2020,
+      7,
+      11
+     ]
+    ],
+    "date-time": "2020-07-11T00:00:00Z",
+    "timestamp": 1594425600000
+   },
+   "content-version": "vor",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  {
+   "start": {
+    "date-parts": [
+     [
+      2020,
+      7,
+      11
+     ]
+    ],
+    "date-time": "2020-07-11T00:00:00Z",
+    "timestamp": 1594425600000
+   },
+   "content-version": "tdm",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>Over the past few months, Citation Style Language developers have worked to address a backlog of feature requests. This work will be reflected in two upcoming releases. The first of these, 1.0.2, is slated for release shortly. Its focus is on easy to implement, non-controversial additions, principally new item types, fields, and terms. We're seeking public comment on the planned released from now until July 26, 2020, 12pm EDT.</jats:p>",
+ "DOI": "10.59350/zwdq7-waa43",
+ "type": "posted-content",
+ "created": {
+  "date-parts": [
+   [
+    2023,
+    6,
+    5
+   ]
+  ],
+  "date-time": "2023-06-05T11:33:49Z",
+  "timestamp": 1685964829000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 0,
+ "title": "Seeking Public Comment on CSL 1.0.2 Release",
+ "prefix": "10.59350",
+ "author": [
+  {
+   "given": "Sebastian",
+   "family": "Karcher",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "31795",
+ "container-title": [],
+ "original-title": [],
+ "link": [
+  {
+   "URL": "https://citationstyles.org/2020/07/11/seeking-public-comment-on-CSL-1-0-2/",
+   "content-type": "text/html",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  },
+  {
+   "URL": "https://rogue-scholar.org/api/records/kr3x6-njb87/files/10.59350_zwdq7-waa43.pdf/content",
+   "content-type": "application/pdf",
+   "content-version": "vor",
+   "intended-application": "text-mining"
+  }
+ ],
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    11,
+    11
+   ]
+  ],
+  "date-time": "2026-11-11T07:43:14Z",
+  "timestamp": 1794382994000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://citationstyles.org/2020/07/11/seeking-public-comment-on-CSL-1-0-2/"
+  }
+ },
+ "subtitle": [],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2020,
+    7,
+    11
+   ]
+  ]
+ },
+ "references-count": 0,
+ "version": {
+  "version": "v1"
+ },
+ "URL": "http://dx.doi.org/10.59350/zwdq7-waa43",
+ "relation": {
+  "is-version-of": [
+   {
+    "id-type": "doi",
+    "id": "10.59350/51hkw-nqv13",
+    "asserted-by": "subject"
+   },
+   {
+    "id-type": "doi",
+    "id": "10.59350/51hkw-nqv13",
+    "asserted-by": "object"
+   }
+  ],
+  "is-part-of": [
+   {
+    "id-type": "doi",
+    "id": "10.59350/csl",
+    "asserted-by": "subject"
+   }
+  ]
+ },
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2020,
+    7,
+    11
+   ]
+  ]
+ },
+ "subtype": "blog"
+}

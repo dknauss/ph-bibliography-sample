@@ -1,0 +1,167 @@
+{
+ "indexed": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    4
+   ]
+  ],
+  "date-time": "2026-12-04T09:34:32Z",
+  "timestamp": 1796376872282,
+  "version": "4.11.3"
+ },
+ "reference-count": 0,
+ "publisher": "University of Sussex",
+ "issue": "3",
+ "license": [
+  {
+   "start": {
+    "date-parts": [
+     [
+      2014,
+      3,
+      19
+     ]
+    ],
+    "date-time": "2014-03-19T00:00:00Z",
+    "timestamp": 1395187200000
+   },
+   "content-version": "unspecified",
+   "delay-in-days": 0,
+   "URL": "https://creativecommons.org/licenses/by/4.0/deed.en"
+  }
+ ],
+ "content-domain": {
+  "domain": [],
+  "crossmark-restriction": false
+ },
+ "abstract": "<jats:p>In this tutorial, you will first learn the basics of Markdown—an easy to read and write markup syntax for plain text—as well as Pandoc, a command line tool that converts plain text into a number of beautifully formatted file types: PDF, .docx, HTML, LaTeX, slide decks, and more.</jats:p>",
+ "DOI": "10.46430/phen0041",
+ "type": "journal-article",
+ "created": {
+  "date-parts": [
+   [
+    2020,
+    5,
+    13
+   ]
+  ],
+  "date-time": "2020-05-13T15:58:33Z",
+  "timestamp": 1589385513000
+ },
+ "source": "Crossref",
+ "is-referenced-by-count": 2,
+ "title": "Sustainable Authorship in Plain Text using Pandoc and Markdown",
+ "prefix": "10.46430",
+ "author": [
+  {
+   "given": "Dennis",
+   "family": "Tenen",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Grant",
+   "family": "Wythoff",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "member": "8707",
+ "published-online": {
+  "date-parts": [
+   [
+    2014,
+    3,
+    19
+   ]
+  ]
+ },
+ "container-title": "Programming Historian",
+ "original-title": [],
+ "language": "en",
+ "deposited": {
+  "date-parts": [
+   [
+    2026,
+    12,
+    4
+   ]
+  ],
+  "date-time": "2026-12-04T08:54:29Z",
+  "timestamp": 1796374469000
+ },
+ "score": 1,
+ "resource": {
+  "primary": {
+   "URL": "https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown"
+  }
+ },
+ "subtitle": [],
+ "editor": [
+  {
+   "given": "Fred",
+   "family": "Gibbs",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "editor"
+    }
+   ]
+  }
+ ],
+ "short-title": [],
+ "issued": {
+  "date-parts": [
+   [
+    2014,
+    3,
+    19
+   ]
+  ]
+ },
+ "references-count": 0,
+ "journal-issue": {
+  "issue": "3",
+  "published-online": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  }
+ },
+ "alternative-id": [
+  "sustainable-authorship-in-plain-text-using-pandoc-and-markdown"
+ ],
+ "URL": "http://dx.doi.org/10.46430/phen0041",
+ "relation": {},
+ "ISSN": [
+  "2397-2068"
+ ],
+ "subject": [],
+ "published": {
+  "date-parts": [
+   [
+    2014,
+    3,
+    19
+   ]
+  ]
+ }
+}

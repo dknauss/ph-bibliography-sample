@@ -1,0 +1,12 @@
+[
+  {
+    "DOI": "10.59350/tqqdg-jgt80",
+    "set": {"language": "fr"},
+    "why": "The record has no language, so English styles title-case the French title (“Zotero, Remanié”)."
+  },
+  {
+    "DOI": "10.59350/c3wkh-25d98",
+    "set": {"language": "de"},
+    "why": "The record has no language; the title and post are in German."
+  }
+]
